@@ -16,7 +16,7 @@ header {
 .nav-list {
     list-style: none;
     padding: 10px;
-    text-align: center;
+    text-align: center; 
 }
 
 .nav-list li {
@@ -59,7 +59,7 @@ main {
 }
 
 .skill-list li {
-    background: #007bff;
+    background: #432f09;
     color: white;
     padding: 8px;
     margin: 5px 0;

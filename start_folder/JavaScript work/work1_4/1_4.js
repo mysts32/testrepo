@@ -2,7 +2,6 @@
 let wantApple = 4;
 let stockApple = 3;
 
-// 実際にカートに追加できる個数
 const addCount = Math.min(wantApple, stockApple);
 
 if (wantApple <= stockApple) {
